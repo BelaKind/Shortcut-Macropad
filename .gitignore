@@ -1,0 +1,15 @@
+# macOS Systemspezifische Dateien
+.DS_Store
+
+# Lokale KiCad-Historie oder Backup-Ordner
+.history/
+
+# KiCad temporäre Dateien und Backups
+*.bak
+*-bak
+*~
+_autosave-*
+*.kicad_prl
+
+# Bestückungs- und Produktionsdaten
+fp-info-cache
